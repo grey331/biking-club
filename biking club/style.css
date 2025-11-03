@@ -1,0 +1,23 @@
+.hide_mobile{
+    display: none;
+}
+.hide_desktop{
+    display: block;}
+
+body{
+    background-color: rgb(169, 249, 249);
+    
+
+}
+.wrap{
+    margin: 2em;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+nav ul {
+    background: white;
+    
+
+}
